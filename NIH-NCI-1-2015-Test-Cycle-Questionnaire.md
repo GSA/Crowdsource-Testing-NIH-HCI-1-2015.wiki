@@ -27,11 +27,8 @@ The report is intended for policy makers, researchers, and public health profess
 
 9)	If this is a responsive design or mobile web application, what is the URL to the application?
 Developmental version link is provided below.  If the site launches prior to testing date, we will provide the production URL instead.
-http://www26.imsweb.com 
- 
-username: mobile
-password: gsatest
 
+Please request this by email.
 
 a.	If this is a responsive design or mobile web application (native application), how can the Tester install the application?
 N/A – this is a responsive website
